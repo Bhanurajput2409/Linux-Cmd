@@ -1,0 +1,18 @@
+||| LINUX CONFIGURATION FILES |||
+
+🚀 Top 10 Linux Configuration Files Every DevOps Engineer Should Know 🐧
+
+Linux is the heart of every DevOps environment — mastering its core configuration files is what separates a good engineer from a great one. 💪
+
+Here are the key files that define how Linux systems truly work:
+
+1️⃣ /etc/passwd & /etc/shadow → Store user info & encrypted passwords
+2️⃣ /etc/sudoers → Defines who can run commands as root
+3️⃣ /etc/hosts & /etc/resolv.conf → Manage hostname & DNS resolution
+4️⃣ /etc/fstab → Handles filesystem mounts at boot
+5️⃣ /var/log/ → Stores system & auth logs for troubleshooting
+6️⃣ /etc/network/interfaces or /etc/netplan/*.yaml → Network configuration
+7️⃣ ~/.bashrc & ~/.bash_profile → User shell & environment setup
+8️⃣ /etc/crontab & /var/spool/cron/ → Scheduled automated tasks
+9️⃣ /var/www/ → Web server files & hosted content
+🔟 /etc/systemd/system/ → Manages services & startup daemons
